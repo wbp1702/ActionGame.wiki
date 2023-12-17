@@ -20,7 +20,7 @@ Combine the precision of action gaming and the awesome movie Star Wars in this a
 * Shifting Landscape
 
 # How to play the game
-Use W,A,S,D to move your ship. You can move your gun and camera with your mouse and shoot with left click. You can also boost using shift. To win the game complete all the levels and beat the final boss. 
+Use W,A,S,D to move your ship. You can move your gun and camera with your mouse, shoot with left/right click.You can regain health by destroying enemy ships and boost using shift. Survive as long as you can and watch out for the mines along your way. 
 
 # Platform Requirements
 •	Internet Connection to itch.io.
