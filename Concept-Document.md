@@ -29,4 +29,4 @@ Use W,A,S,D to move your ship. You can move your gun and camera with your mouse,
 
 # Game Synopsis
 Set in space, this new 3d Top-Down Shooter is the next star wars like space shooter. Set in a futurist environment, your mission is to survive this rebellion invasion and take back control of your space station. 
-# Level Documentation
+
