@@ -1,1 +1,1 @@
-a
+The Asteroid, Mine, Enemy, and Player classes all derive from the Entity class which acts as an interface for objects to interact with one another (mainly health). 
